@@ -1,1 +1,1 @@
-7. August go online
+14. August – go online
