@@ -1,0 +1,41 @@
+<Anmeldung>
+	<Firma>Softec AG</Firma>
+	<Anrede>1</Anrede>
+	<Name>Muster</Name>
+	<Vorname>Debora</Vorname>
+	<Strasse>Bahnhofstrasse 3</Strasse>
+	<PLZ>6312</PLZ>
+	<Ort>Steinhausen</Ort>
+	<TelefonP>0412345678</TelefonP>
+	<TelefonG>0417470720</TelefonG>
+	<Mobile>0791234567</Mobile>
+	<Email>md@softec.ch</Email>
+  <Bemerkung>Bemerkungstext</Bemerkung>
+  <KursID>1714305</KursID>
+  <KlassenID>619905</KlassenID>
+  <StrName>Bahnhofstrasse</StrName>
+  <StrNr>3</StrNr>
+  <MailG>md@geschaeft.ch</MailG>
+  <MailEvs>md@evs.ch</MailEvs>
+  <Zusatzfeld1>Info Zusatzfeld 1</Zusatzfeld1>
+  <Zusatzfeld2>Info Zusatzfeld 2</Zusatzfeld2>
+  <Geburtsdatum>15.06.1993</Geburtsdatum>
+  <Klgt1Id>760</Klgt1Id>
+  <Klgt2Id>763</Klgt2Id>
+  <Funktion>Testfunktion</Funktion>
+  <LandId>1</LandId>
+  <Heimatort>Zug</Heimatort>
+  <PersonZusatz>Person Zusatz</PersonZusatz>
+  <Beruf>Tstberuf</Beruf>
+  <Personalnummer>111</Personalnummer>
+  <AgName1>AG Name 1</AgName1>
+  <AgName2>AG Name 2</AgName2>
+  <AgStrasse>AG Strasse 12a</AgStrasse>
+  <AgStrName>AG Strasse</AgStrName>
+  <AgStrNr>12a</AgStrNr>
+  <AgPLZ>6300</AgPLZ>
+  <AgOrt>Zug</AgOrt>
+  <AnmeldetypId>4</AnmeldetypId>
+  <AnmeldeartId>20</AnmeldeartId>
+  <PreisgruppeId>55</PreisgruppeId>
+</Anmeldung>
