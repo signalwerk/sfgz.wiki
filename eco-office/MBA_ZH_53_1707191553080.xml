@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<anmeldungen created="19.07.2017 15:53:08">
+  <Anmeldung>
+    <KursID>2137518</KursID>
+    <KlassenID>750635</KlassenID>
+    <Anrede>Frau</Anrede>
+    <Name>Test</Name>
+    <Vorname>Testine</Vorname>
+    <Strasse>Teststr. 1</Strasse>
+    <StrName>Teststr.</StrName>
+    <StrNr>1</StrNr>
+    <PLZ>8000</PLZ>
+    <Ort>Zürich</Ort>
+    <TelefonP>079 777 77 77</TelefonP>
+    <TelefonG>044 444 44 44</TelefonG>
+    <Mobile>033 333 333 33</Mobile>
+    <Email>yvonne.koppitsch@sfgz.ch</Email>
+    <Geburtsdatum>01.01.2000</Geburtsdatum>
+    <AgName1>Muster AG</AgName1>
+    <AgName2>Frau Margrit Meier</AgName2>
+    <AgStrasse>Zoostr. 2</AgStrasse>
+    <AgStrName>Zoostr.</AgStrName>
+    <AgStrNr>2</AgStrNr>
+    <AgPLZ>7000</AgPLZ>
+    <AgOrt>Chur</AgOrt>
+  </Anmeldung>
+</anmeldungen>
