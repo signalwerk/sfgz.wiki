@@ -1,7 +1,7 @@
 # Import
 Die Anmeldung über die Website wird in Eco Office importiert. 
 
-Import-File (example):
+Import-File – mögliche Felder (Example):
 [test.test2.xml](./eco-office/test2.xml)
 
 ## Eingabe auf alter Website
