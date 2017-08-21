@@ -1,5 +1,5 @@
 # Import
-Die Anmeldung über die Website wird in EcoOpen importiert. 
+Die Anmeldung über die Website wird in EcoOpen importiert. Es wird jeweils um 08:00 via FTP auf den sfgz.ch-Web-Server zugegriffen.
 
 Import-File – mögliche Felder (Example):
 [test.test2.xml](./eco-open/test2.xml)
