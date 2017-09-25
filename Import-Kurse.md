@@ -9,5 +9,6 @@ Jede Durchführung kann einer der folgenden Status-Codes annehmen:
 ```
 Geplante Durchführung = 0 (Anmeldung immer noch möglich)
 Definitiv Durchführung = 1 (Anmeldung immer noch möglich)
+Kurs abgesagt = 2 (Anmeldung nicht mehr möglich)
 Durchführung ausgebucht = 3 (Anmeldung nicht mehr möglich)
 ```
