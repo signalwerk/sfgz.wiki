@@ -6,11 +6,16 @@ Jeder Kurs hat mehrere Durchführungen.
 
 ## Durchführung
 Jede Durchführung kann einer der folgenden Status-Codes annehmen:
-```
-Geplante Durchführung = 0 (Anmeldung immer noch möglich)
-Definitiv Durchführung = 1 (Anmeldung immer noch möglich)
-Kurs abgesagt = 2 (Anmeldung möglich → Teilnehmer wird manuell auf nächsten Kurs verwiesen)
-Durchführung ausgebucht = 3 (Anmeldung nicht mehr möglich)
-```
+
+
+| Wert | In Kursverwaltung von Schule | Bedeutung               | Effekt                                                                      | 
+|------|------------------------------|-------------------------|-----------------------------------------------------------------------------| 
+| 0    | Geplant                      | Geplante Durchführung   | Button für Anmeldung                                                        | 
+| 1    | Findet statt                 | Definitiv Durchführung  | Button für Anmeldung                                                        | 
+| 2    | Abgesagt                     | Kurs abgesagt           | Button für Anmeldung  → Teilnehmer wird manuell auf nächsten Kurs verwiesen | 
+| 3    | Warteliste                   | Durchführung ausgebucht | Hinweis «Ausgebucht»  → Anmeldung nicht mehr möglich                        | 
+| 4    | Ist gestartet                | Kurs läuft              | Ganzer Kurs wird ausgeblendet                                               | 
+
+
 Wenn eine Durchführung die Property `anmerkung` (`durchfuehrungen/durchfuehrung/anmerkung` im XML) hat, muss `end`, `von`, `bis`, `veranstaltungen`, `lektionen` nicht berücksichtigt werden, da in `anmerkung` die Angaben als Freitext stehen.
 
