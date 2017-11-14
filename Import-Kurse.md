@@ -1,5 +1,5 @@
 Die Kurse werden über ein Schnittstelle angeliefert: 
-`http://intern.sfgz.ch/wbkurscms/getxml.aspx` das Datenmodell wird von dort übernommen.
+`http://intern.sfgz.ch/wbkurscms/getxml.aspx` (XML) das Datenmodell wird von dort übernommen.
 
 ## Kurs
 Jeder Kurs hat mehrere Durchführungen. 
