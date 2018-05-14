@@ -1,6 +1,8 @@
 Die Kurse werden über ein Schnittstelle angeliefert: 
 `http://intern.sfgz.ch/wbkurscms/getxml.aspx` (XML) das Datenmodell wird von dort übernommen.
-Das Kurs-System wird von [Gadola Information Systems GmbH](www.gadola.com) betreut. Ansprechsperson: Martin Gadola
+Das Kurs-System wird von [Gadola Information Systems GmbH](www.gadola.com) betreut. Ansprechsperson: Martin Gadola  
+Der Import wird immer um 00:00 ausgeführt.
+
 
 ## Kurs
 Jeder Kurs hat mehrere Durchführungen. 
