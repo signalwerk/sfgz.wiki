@@ -23,5 +23,5 @@ Jede Durchführung kann einer der folgenden Status-Codes annehmen:
 | 4    | Ist gestartet                | Kurs läuft              | Ganzer Kurs wird ausgeblendet                                               | 
 
 
-Wenn eine Durchführung die Property `anmerkung` (`durchfuehrungen/durchfuehrung/anmerkung` im XML) hat, muss `end`, `von`, `bis`, `veranstaltungen`, `lektionen` nicht berücksichtigt werden, da in `anmerkung` die Angaben als Freitext stehen.
+Wenn eine Durchführung die Property `anmerkung` (`/document/kurse/kurs/versionen/version/durchfuehrungen/durchfuehrung/anmerkung` im XML) hat, muss `end`, `von`, `bis`, `veranstaltungen`, `lektionen` nicht berücksichtigt werden, da in `anmerkung` die Angaben als Freitext stehen.
 
