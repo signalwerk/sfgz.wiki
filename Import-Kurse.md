@@ -7,7 +7,7 @@ Der Import wird immer um 00:00 ausgeführt.
 ## Kurs
 Jeder Kurs hat mehrere Durchführungen. 
 
-### Sortierung in Darstellung
+### Darstellung (Sortierung) 
 Die Kurse werden zuerst nach dem Feld `/document/kurse/kurs/reihenfolge` sortiert und dann nach `/document/kurse/kurs/versionen/version/titel`
 
 ## Durchführung
@@ -23,5 +23,5 @@ Jede Durchführung kann einer der folgenden Status-Codes annehmen:
 | 4    | Ist gestartet                | Kurs läuft              | Ganzer Kurs wird ausgeblendet                                               | 
 
 
-Wenn eine Durchführung die Property `anmerkung` (`/document/kurse/kurs/versionen/version/durchfuehrungen/durchfuehrung/anmerkung` im XML) hat, muss `end`, `von`, `bis`, `veranstaltungen`, `lektionen` nicht berücksichtigt werden, da in `anmerkung` die Angaben als Freitext stehen.
+Wenn eine Durchführung die Property `anmerkung` (`/document/kurse/kurs/versionen/version/durchfuehrungen/durchfuehrung/anmerkung`) hat, muss `end`, `von`, `bis`, `veranstaltungen`, `lektionen` nicht berücksichtigt werden, da in `anmerkung` die Angaben als Freitext stehen.
 
