@@ -7,6 +7,9 @@ Der Import wird immer um 00:00 ausgeführt.
 ## Kurs
 Jeder Kurs hat mehrere Durchführungen. 
 
+### Sortierung in Darstellung
+Die Kurse werden zuerst nach dem Feld `/document/kurse/kurs/reihenfolge` sortiert und dann nach `/document/kurse/kurs/versionen/version/titel`
+
 ## Durchführung
 Jede Durchführung kann einer der folgenden Status-Codes annehmen:
 
