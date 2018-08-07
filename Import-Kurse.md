@@ -25,3 +25,10 @@ Jede Durchführung kann einer der folgenden Status-Codes annehmen:
 
 Wenn eine Durchführung die Property `anmerkung` (`/document/kurse/kurs/versionen/version/durchfuehrungen/durchfuehrung/anmerkung`) hat, muss `end`, `von`, `bis`, `veranstaltungen`, `lektionen` nicht berücksichtigt werden, da in `anmerkung` die Angaben als Freitext stehen.
 
+# Neue Schnittstelle
+Im moment ist eine neue Kurs-Schnittstelle in der Entwicklung:
+
+* URL: [Testdaten](https://daten.sfgz.ch/?type=90)
+
+## Bemerkungen
+* Alle Links zu Kursen (`<a href="?kurs=2747">...</a>`) müssen noch korrekt ergänzt werden
