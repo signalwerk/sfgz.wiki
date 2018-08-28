@@ -1,5 +1,5 @@
 Die Kurse werden über ein Schnittstelle angeliefert: 
-`http://intern.sfgz.ch/wbkurscms/getxml.aspx` (XML) das Datenmodell wird von dort übernommen.
+`http://intern.sfgz.ch/wbkurscms/getxml.aspx` (XML) das Datenmodell wird von dort übernommen (alte Server-IP: 194.230.79.242).
 Das Kurs-System wird von [Gadola Information Systems GmbH](www.gadola.com) betreut. Ansprechsperson: Martin Gadola  
 Der Import wird immer um 00:00 ausgeführt.
 
