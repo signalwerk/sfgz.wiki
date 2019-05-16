@@ -17,4 +17,8 @@ Der Name wurde aufgrund der bereits bestehenden Tags `<Reihenfolge />` gewählt.
 ```
 
 
+### Betroffene Code-Stellen
+* [Ausgabe](https://github.com/signalwerk/sfgz/blob/master/Resources/Private/Fusion/NodeTypes/CourseView.fusion#L8)
+
+
 
