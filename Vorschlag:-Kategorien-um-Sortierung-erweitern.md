@@ -18,6 +18,7 @@ Der Name wurde aufgrund der bereits bestehenden Tags `<Reihenfolge />` gewählt.
 
 
 ### Betroffene Code-Stellen
+* [Import](https://github.com/signalwerk/sfgz/blob/master/Classes/signalwerk/sfgz/Controller/CourseController.php#L517-L519)
 * [Ausgabe](https://github.com/signalwerk/sfgz/blob/master/Resources/Private/Fusion/NodeTypes/CourseView.fusion#L8)
 
 
