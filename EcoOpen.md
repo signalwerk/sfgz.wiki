@@ -1,4 +1,10 @@
-# Import
+## Impoprt Kurse
+Der Job welcher dies Kurs-Daten per FTP-Server hochlädt (`/html/Data/API/import/ecoopen/WB_Kurse.csv`) läuft um 00:20 Uhr (nachts).
+
+
+
+
+## Export
 Die Anmeldung über die Website wird in EcoOpen importiert. Es wird jeweils um 08:00 via FTP auf den sfgz.ch-Web-Server zugegriffen.
 
 ```
