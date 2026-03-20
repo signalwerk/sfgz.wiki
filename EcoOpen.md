@@ -9,7 +9,7 @@ Aus dem EcoOpen wird jede Nacht ein Export aller Kurse für die Website aufberei
 Beispieldatei: [WB_Kurse.csv](https://github.com/signalwerk/sfgz/files/14972552/WB_Kurse.csv)
 
 Der Job welcher dies Kurs-Daten per FTP-Server hochlädt (`/html/Data/API/import/ecoopen/WB_Kurse.csv`) läuft um 00:20 Uhr (nachts).
-
+Neos importiert die Datei um 01:00 Uhr (nachts).
 
 
 
