@@ -12,7 +12,8 @@ Der Job welcher dies Kurs-Daten per FTP-Server hochlädt (`/html/Data/API/import
 Neos importiert die Datei um 01:00 Uhr (nachts).
 
 ```
-server: sfgz.ch
+host: sfgz.ch
+port: 2222
 user: ecoopen-kurse@sfgz.ch
 password: *** (bitte Stefan Huber fragen)
 ```
@@ -25,7 +26,8 @@ Beispieldatei vom Webserver erzeugt: [XML-File](./eco-open/MBA_ZH_53_17071915530
 Die Anmeldung über die Website wird in EcoOpen importiert. Es wird jeweils um 08:00 via FTP auf den sfgz.ch-Web-Server zugegriffen.
 
 ```
-server: sfgz.ch
+host: sfgz.ch
+port: 2222
 user: ecoopen@sfgz.ch
 password: *** (bitte Stefan Huber fragen)
 ```
