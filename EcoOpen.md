@@ -39,3 +39,7 @@ Import-File – mögliche Felder (Beispiel von Mittelschul- und Berufsbildungsam
 
 ## Import in Eco Office
 ![Eco Office](./eco-open/ecoopen.png)
+
+
+## Info
+Vom Mittelschul- und Berufsbildungsamt gibt es noch einen weiteren Export (`EcoExportWbKurseHeute.csv`), der für den Infoscreen am Haupteingang benötigt wird. Dieser Export steht in keinem Zusammenhang mit der sfgz.ch-Website. Die Datei wird an einen anderen Server gesendet, und die Website hat keinen Zusammenhang mit dem Infoscreen.
