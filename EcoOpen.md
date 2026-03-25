@@ -16,6 +16,7 @@ host: sfgz.ch
 port: 2222
 user: ecoopen-kurse@sfgz.ch
 password: *** (bitte Stefan Huber fragen)
+path: WB_Kurse.csv
 ```
 
 ## Export von Anmeldungen an EcoOpen
@@ -30,6 +31,7 @@ host: sfgz.ch
 port: 2222
 user: ecoopen@sfgz.ch
 password: *** (bitte Stefan Huber fragen)
+path: *.xml
 ```
 
 Import-File – mögliche Felder (Beispiel von Mittelschul- und Berufsbildungsamt | Informatikabteilung):
